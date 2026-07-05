@@ -1,39 +1,171 @@
----
-layout: default
-title : Homepage
-navbar_title: Home
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jacob Kang — Computational Neuroscience</title>
+  <meta name="description" content="Jacob Kang — Ph.D. student in Bioengineering at the University of Maryland. Affective neuroscience, computational neuroscience, brain imaging, and machine learning." />
+  <meta name="author" content="Jacob Kang" />
+  <meta name="theme-color" content="#fbfaf7" />
 
-<div class="row">
-    <div class="col-lg-3 col-md-4">
-        {% include widgets/profile_card_mini.html %}
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jacob Kang — Computational Neuroscience" />
+  <meta property="og:description" content="Affective and computational neuroscience — latent neural representations, brain dynamics, and effective connectivity." />
+  <meta property="og:image" content="https://mdsnpr.github.io/assets/portrait.jpg" />
+  <meta property="og:url" content="https://mdsnpr.github.io/" />
+  <link rel="canonical" href="https://mdsnpr.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="#top">Jacob&nbsp;Kang</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#news">News</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <div class="col-lg-9 col-md-8">
+  </header>
 
-        {% include widgets/profile_card_bio_only.html %}
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas class="hero-canvas" id="net" aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow" id="hero-role"></p>
+          <h1 class="hero-name" id="hero-name"></h1>
+          <div class="hero-actions" id="hero-actions"></div>
+        </div>
+        <figure class="hero-portrait reveal">
+          <img id="hero-img" src="assets/portrait.jpg" width="560" height="746" alt="Portrait of Jacob Kang" />
+        </figure>
+      </div>
+    </section>
 
-        <!-- Debugging widgets -->
-        {% include widgets/debug_repo_name.html %}
-        {% include widgets/debug_url.html %}
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="section-kicker reveal">01 — About</p>
+        <h2 class="section-title reveal">A computational neuroscientist</h2>
+        <div class="about-grid">
+          <div class="about-bio reveal" id="about-bio"></div>
+          <aside class="about-side reveal">
+            <h3 class="side-title">Research Interests</h3>
+            <ul class="tag-list" id="about-interests"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-        {% if site.data.display.homepage.show_experience %}
-            {% include widgets/experience_card.html %}
-        {% endif %}
+    <!-- RESEARCH -->
+    <section class="section section-alt" id="research">
+      <div class="wrap">
+        <p class="section-kicker reveal">02 — Research</p>
+        <h2 class="section-title reveal">What I work on</h2>
+        <div class="research-list" id="research-list"></div>
+      </div>
+    </section>
 
-        {% if site.data.display.homepage.show_news %}
-        {% assign count_news = site.news | size %}
-        {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-        {% endif %}
-        {% endif %}
+    <!-- PUBLICATIONS -->
+    <section class="section" id="publications">
+      <div class="wrap">
+        <p class="section-kicker reveal">03 — Publications</p>
+        <h2 class="section-title reveal">Selected work
+          <a class="title-link" id="scholar-link" target="_blank" rel="noopener">Google Scholar &rarr;</a>
+        </h2>
+        <div id="pub-groups"></div>
 
-        {% if site.data.display.homepage.show_selected_publications %}
-        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {%
-        include widgets/publication_card.html
-        publications=pubs
-        title='<i class="fas fa-star"></i> Selected Publications'
-        %}
-        {% endif %}
+        <h3 class="subsection reveal">Presentations</h3>
+        <ol class="pres-list" id="pres-list"></ol>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section section-alt" id="news">
+      <div class="wrap">
+        <p class="section-kicker reveal">04 — News</p>
+        <h2 class="section-title reveal">Recent updates</h2>
+        <ul class="news-list" id="news-list"></ul>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section class="section" id="cv">
+      <div class="wrap">
+        <p class="section-kicker reveal">05 — Curriculum Vitae</p>
+        <h2 class="section-title reveal">Background
+          <a class="title-link" id="cv-link" target="_blank" rel="noopener">Download PDF &darr;</a>
+        </h2>
+
+        <div class="cv-block reveal">
+          <h3 class="cv-heading">Education</h3>
+          <div id="cv-education"></div>
+        </div>
+
+        <div class="cv-block reveal">
+          <h3 class="cv-heading">Research Experience</h3>
+          <div id="cv-experience"></div>
+        </div>
+
+        <div class="cv-columns">
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Teaching & Appointments</h3>
+            <div id="cv-teaching"></div>
+          </div>
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Mentoring</h3>
+            <div id="cv-mentoring"></div>
+          </div>
+        </div>
+
+        <div class="cv-columns">
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Honors & Awards</h3>
+            <div id="cv-awards"></div>
+          </div>
+          <div class="cv-block reveal">
+            <h3 class="cv-heading">Skills</h3>
+            <div id="cv-skills"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="wrap contact-wrap">
+        <p class="section-kicker reveal">06 — Contact</p>
+        <h2 class="section-title reveal">Get in touch</h2>
+        <p class="contact-lead reveal" id="contact-lead"></p>
+        <div class="hero-actions reveal" id="contact-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span id="footer-name"></span>
+      <span class="footer-meta">Built with plain HTML, CSS &amp; a little JavaScript.</span>
     </div>
-</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
