@@ -38,10 +38,11 @@ window.SITE = {
     "I build computational methods to uncover the brain’s latent, nonstationary dynamics — across modalities and species.",
 
   interests: [
-    "Computational & Affective Neuroscience",
+    "Computational Neuroscience",
     "Brain Imaging",
     "Machine Learning",
     "Nonstationary Dynamics",
+    "Emotion",
   ],
 
   bio: [
@@ -64,13 +65,13 @@ window.SITE = {
       title: "Brain-State Dynamics Across Modalities & Species",
       blurb:
         "Using Hidden Markov Model–based analysis of simultaneous EEG–fMRI in humans and Ca<sup>2+</sup>–fMRI in mice, I identify recurring, nonstationary brain states and map how neural and hemodynamic dynamics couple in time. This work uncovered a reproducible neural–BOLD state motif with strong negative engagement of the default-mode and frontoparietal networks — conserved across modalities and species.",
-      tags: ["EEG–fMRI", "Hidden Markov Models", "Brain States"],
+      tags: ["Simultaneous EEG–fMRI", "Hidden Markov Models", "Brain States"],
     },
     {
       title: "Interpretable Neural Signatures of Neurodegeneration",
       blurb:
         "I design frameworks that pair Dynamic Mode Decomposition with deep learning to detect Alzheimer’s disease from EEG while preserving the nonstationary structure of the signal. Clustered pattern projection stabilizes these dynamics into an interpretable, confidence-aware representation for more reliable classification.",
-      tags: ["EEG", "Dynamic Mode Decomposition", "Deep Learning"],
+      tags: ["EEG", "Dynamic Mode Decomposition", "Machine Learning"],
     },
     {
       title: "Data-Driven Brain Effective Connectivity",
@@ -198,20 +199,20 @@ window.SITE = {
 
   // ---- News -----------------------------------------------------------------
   news: [
+      {
+      date: "2026-08-13",
+      html:
+        "Presenting our neural–BOLD state-motif work at the <strong>BRAIN Initiative Meeting 2026</strong>.",
+    },
     {
-      date: "2026-08-01",
+      date: "2026-08-10",
       html:
         "Beginning my Ph.D. in the Fischell Department of Bioengineering at the University of Maryland, advised by Prof. Nan Xu.",
     },
     {
-      date: "2026-06-19",
+      date: "2026-07-30",
       html:
         "Our paper on clustered pattern projection for EEG dementia classification was <strong>accepted at Frontiers in Neuroscience</strong>.",
-    },
-    {
-      date: "2026-05-01",
-      html:
-        "Accepted to present our neural–BOLD state-motif work at the <strong>BRAIN Initiative Meeting 2026</strong>.",
     },
     {
       date: "2026-02-10",
