@@ -48,9 +48,8 @@ window.SITE = {
   ],
 
   bio: [
-    "I am a Ph.D. student in the Fischell Department of Bioengineering at the University of Maryland, College Park, advised by <a href='https://www.inspirelab.site/members/nan-xu.html' target='_blank' rel='noopener'>Prof. Nan Xu</a> in the <a href='https://www.inspirelab.site' target='_blank' rel='noopener'>INSPIRE Lab</a>. I earned my B.S. in Computer Science and Mathematics (Statistics) at the University of Maryland. My research lies at the intersection of affective neuroscience, computational neuroscience, and machine learning.",
-    "My current research focuses on neural world modeling of brain–emotion dynamics and brain-state dynamics across modalities and species. I study generative models of neural dynamics and use hidden Markov models to investigate recurring brain states and neural–hemodynamic coupling in human EEG-fMRI and mouse calcium-fMRI.",
-    "During my undergraduate years at Maryland I was mentored by <a href='https://scholar.google.com/citations?user=hBKWbpsAAAAJ&hl=en' target='_blank' rel='noopener'>Prof. James A. Yorke</a>, whose guidance on research and academic life has shaped the way I think. I also collaborate with Dr. Jonghyeon Seo on EEG-based dementia classification using dynamic mode decomposition, where we developed clustered pattern projection to improve reliability.",
+    "I am a Ph.D. student in Bioengineering at the University of Maryland, advised by <a href='https://www.inspirelab.site/members/nan-xu.html' target='_blank' rel='noopener'>Prof. Nan Xu</a> in the <a href='https://www.inspirelab.site' target='_blank' rel='noopener'>INSPIRE Lab</a>. I earned my B.S. in Computer Science and Mathematics (Statistics) at Maryland.",
+     "My research focuses on neural world modeling of brain-emotion and brain-state dynamics across modalities and species. I use generative and hidden Markov models to study recurring brain states and neural-hemodynamic coupling in human EEG-fMRI and mouse calcium-fMRI.",
   ],
 
   // ---- Quick stats (used by the interactive design) -------------------------
