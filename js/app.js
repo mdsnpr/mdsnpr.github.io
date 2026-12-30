@@ -132,7 +132,7 @@
       return (
         '<div class="cv-row"><div class="cv-main">' +
         (e.logo ? '<img class="cv-logo" src="' + e.logo + '" alt="">' : "") +
-        '<div><div class="cv-role">' + e.degree + '</div><div class="cv-sub">' + e.school + " — " + e.detail + "</div></div></div>" +
+        '<div><div class="cv-role">' + e.degree + '</div><div class="cv-sub">' + e.school + (e.detail ? " — " + e.detail : "") + "</div></div></div>" +
         '<div class="cv-date">' + e.date + "</div></div>"
       );
     })
