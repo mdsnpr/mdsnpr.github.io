@@ -60,9 +60,9 @@ window.SITE = {
   // ---- Research themes ------------------------------------------------------
   research: [
     {
-      title: "Brain-State Dynamics Across Modalities & Species",
-      bullets: ["Hidden Markov models of human EEG–fMRI and mouse calcium–fMRI", "Recurring brain states and neural–hemodynamic coupling"],
-      tags: ["Simultaneous EEG–fMRI", "Hidden Markov Models", "Brain States"],
+      title: "Neural World Modeling of Brain–Emotion Dynamics",
+      bullets: ["Generative models of neural dynamics", "Brain–emotion dynamics over time"],
+      tags: ["Neural World Models", "Brain–Emotion Dynamics", "Generative Modeling"],
     },
     {
       title: "Brain Forecasting and Symptom Prediction",
