@@ -65,6 +65,11 @@ window.SITE = {
       tags: ["Neural World Models", "Brain–Emotion Dynamics", "Generative Modeling"],
     },
     {
+      title: "Brain-State Dynamics Across Modalities & Species",
+      bullets: ["Hidden Markov models of human EEG-fMRI and mouse calcium-fMRI", "Recurring brain states and neural-hemodynamic coupling"],
+      tags: ["Simultaneous EEG-fMRI", "Hidden Markov Models", "Human and Mouse Brain States"],
+    },
+    {
       title: "Brain Forecasting and Symptom Prediction",
       bullets: ["Brain forecasting from rehabilitation video", "Symptom prediction in post-concussive vestibular dysfunction"],
       tags: ["Brain Forecasting", "Rehabilitation", "Machine Learning"],
