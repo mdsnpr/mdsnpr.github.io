@@ -254,9 +254,11 @@ a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-o
 .research-figure img { display: block; width: 100%; height: auto; }
 .research-figure figcaption { margin-top: 8px; font-size: .8rem; line-height: 1.4; }
 @media (max-width: 760px) { #research-list { grid-template-columns: 1fr; } #research-list .research-item:has(.research-figure) { grid-template-columns: 1fr; } }
-/* Maryland-inspired red and gold navigation */
-.nav, .nav-links { background: #a30d20; }
-.nav, .nav.scrolled { border-bottom: 3px solid #ffd200; }
-.nav-brand, .nav-brand:hover, .nav-links a, .nav-links a:hover, .nav-links a.active { color: #fff; }
-.nav-links a::after { background: #ffd200; }
-.nav-toggle span { background: #fff; }
+/* Readable, understated navigation */
+.nav, .nav-links { background: #fbfaf7; }
+.nav, .nav.scrolled { border-bottom: 1px solid #e8d9dc; }
+.nav-brand, .nav-brand:hover { color: #a30d20; font-family: var(--sans); font-weight: 700; }
+.nav-links a { color: #1c1c22; font-family: var(--sans); font-size: .9rem; font-weight: 500; }
+.nav-links a:hover, .nav-links a.active { color: #a30d20; }
+.nav-links a::after { background: #a30d20; }
+.nav-toggle span { background: #1c1c22; }
