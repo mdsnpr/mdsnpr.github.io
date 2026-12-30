@@ -42,7 +42,7 @@
 
   /* ---- HERO ---- */
   $("#hero-role").textContent = S.role + " · " + S.affiliation;
-  $("#hero-name").innerHTML = S.name + '<span class="alt">' + S.nameSecondary + "</span>";
+  $("#hero-name").textContent = S.name;
   var actions =
     link("mailto:" + S.email, "Email", ICON.mail, true) +
     link(S.cv, "CV", ICON.doc) +
@@ -60,9 +60,11 @@
   $("#research-list").innerHTML = S.research
     .map(function (r) {
       return (
-        '<article class="research-item reveal"><h3>' + r.title + "</h3><p>" + r.blurb + "</p>" +
-        '<div class="research-tags">' + r.tags.map(function (t) { return "<span>" + t + "</span>"; }).join("") +
-        "</div></article>"
+        '<article class="research-item reveal"><div class="research-content"><h3>' + r.title + '</h3>' +
+         '<ul class="research-bullets">' + r.bullets.map(function (b) { return "<li>" + b + "</li>"; }).join("") + '</ul>' +
+         '<div class="research-tags">' + r.tags.map(function (t) { return "<span>" + t + "</span>"; }).join("") + '</div></div>' +
+         (r.figure ? '<figure class="research-figure"><img src="' + r.figure.src + '" alt="' + r.figure.alt + '"><figcaption><a href="' + r.figure.href + '" target="_blank" rel="noopener">' + r.figure.caption + '</a></figcaption></figure>' : "") +
+         '</article>'
       );
     })
     .join("");
@@ -86,7 +88,9 @@
   }
   var groups = [
     ["Peer-reviewed", S.publications.peerReviewed],
+     ["In revision", S.publications.inRevision],
     ["Under review", S.publications.underReview],
+     ["Preprints", S.publications.preprints],
     ["In preparation", S.publications.inPreparation],
   ];
   $("#pub-groups").innerHTML = groups
@@ -110,6 +114,9 @@
   function fmtDate(d) {
     var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
     var parts = d.split("-");
+     if (parts.length === 1) return parts[0];
+     if (parts.length === 2) return months[parseInt(parts[1], 10) - 1] + " " + parts[0];
+     
     return months[parseInt(parts[1], 10) - 1] + " " + parseInt(parts[2], 10) + ", " + parts[0];
   }
   $("#news-list").innerHTML = S.news
