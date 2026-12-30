@@ -224,6 +224,7 @@ window.SITE = {
       school: "University of Maryland, College Park",
       degree: "Ph.D. in Bioengineering",
       details: "Fischell Department of Bioengineering · Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
+       detail: "Collaborators: Luiz Pessoa and Harish Babu",
       date: "Aug 2026 – Present",
       logo: "assets/umd.svg",
     },
@@ -231,6 +232,7 @@ window.SITE = {
       school: "University of Maryland, College Park",
       degree: "B.S. in Computer Science & Mathematics (Statistics)",
       details: "GPA 3.91/4.00 · Cum Laude · Research advisors: Nan Xu and Joshua S. Weitz · Academic advisor: James A. Yorke",
+       detail: "GPA 3.91/4.00",
       date: "Jan 2024 – May 2026",
       logo: "assets/umd.svg",
     },
@@ -304,7 +306,7 @@ window.SITE = {
     {
       name: "Vishal Senthilkumar",
       detail:
-        "Computer Science, University of Maryland · Quasi-periodic spatiotemporal patterns in infant fMRI (prenatal opioid exposure)",
+        "Computer Science, University of Maryland",
       date: "May 2026 – Present",
     },
   ],
