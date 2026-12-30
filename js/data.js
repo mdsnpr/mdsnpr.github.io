@@ -11,8 +11,8 @@
 ============================================================================= */
 window.SITE = {
   // ---- Identity -------------------------------------------------------------
-  name: "Jacob Kang",
-  nameSecondary: "Taeyun Kang",
+  name: "Jacob (Taeyun) Kang",
+  nameSecondary: "",
   role: "Ph.D. Student in Bioengineering",
   affiliation: "University of Maryland, College Park",
   department: "Fischell Department of Bioengineering",
@@ -65,14 +65,16 @@ window.SITE = {
       tags: ["Simultaneous EEG–fMRI", "Hidden Markov Models", "Brain States"],
     },
     {
-      title: "Interpretable Neural Signatures of Neurodegeneration",
-      bullets: ["Dynamic mode decomposition and deep learning for Alzheimer's detection from EEG", "Clustered pattern projection for reliable disorder patterns"],
-      tags: ["EEG", "Dynamic Mode Decomposition", "Machine Learning"],
+      title: "Brain Forecasting and Symptom Prediction",
+      bullets: ["Brain forecasting from rehabilitation video", "Symptom prediction in post-concussive vestibular dysfunction"],
+      tags: ["Brain Forecasting", "Rehabilitation", "Machine Learning"],
+       figure: { src: "assets/forecast-figure2.png", alt: "Brain forecasting and symptom prediction architecture", href: "https://doi.org/10.64898/2026.12.11.26370283", caption: "Zhao et al., Figure 2 (CC BY 4.0)" },
     },
     {
       title: "Data-Driven Brain Effective Connectivity",
       bullets: ["Distribution-aware channel capacity for effective connectivity", "Signal filtering to isolate causally informative components"],
       tags: ["Effective Connectivity", "Information Theory", "Signal Filtering"],
+       figure: { src: "assets/jian-figure1.png", alt: "Distribution-aware channel-capacity framework for effective connectivity", href: "https://arxiv.org/abs/2609.32774", caption: "Jian et al., Figure 1" },
     },
   ],
 
@@ -180,8 +182,6 @@ window.SITE = {
   // ---- News -----------------------------------------------------------------
   news: [
     { date: "2026", html: "Awarded a Dean's Fellowship at the University of Maryland." },
-    { date: "2026", html: "Served as a paper reviewer for ACM Transactions on Multimedia Computing, Communications, and Applications." },
-    { date: "2026", html: "Released a preprint on detecting high-frequency brain disorder signals using dynamic mode decomposition from EEG." },
       {
       date: "2026-08-13",
       html:
@@ -197,7 +197,8 @@ window.SITE = {
       html:
         "Our paper on clustered pattern projection for EEG dementia classification was <strong>accepted at Frontiers in Neuroscience</strong>.",
     },
-    {
+     { date: "2026-06", html: "Started as a Faculty Assistant in the Fischell Department of Bioengineering at the University of Maryland." },
+     {
       date: "2026-02-10",
       html:
         "New paper on DMD-based clustered pattern projection published in <strong>Diagnostics</strong>. <a href='https://www.mdpi.com/2075-4418/16/4/530' target='_blank' rel='noopener'>Read more &raquo;</a>",
