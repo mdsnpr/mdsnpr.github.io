@@ -224,7 +224,7 @@ window.SITE = {
       school: "University of Maryland, College Park",
       degree: "Ph.D. in Bioengineering",
       details: "Fischell Department of Bioengineering · Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
-       detail: "Collaborators: Luiz Pessoa and Harish Babu",
+      detail: "Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
       date: "Aug 2026 – Present",
       logo: "assets/umd.svg",
     },
