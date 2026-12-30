@@ -14,7 +14,6 @@ window.SITE = {
   name: "Jacob Kang",
   nameSecondary: "Taeyun Kang",
   role: "Ph.D. Student in Bioengineering",
-  roleShort: "Affective · Computational Neuroscience",
   affiliation: "University of Maryland, College Park",
   department: "Fischell Department of Bioengineering",
   location: "College Park, Maryland, USA",
@@ -55,7 +54,6 @@ window.SITE = {
   stats: [
     { value: 3, label: "Peer-reviewed articles" },
     { value: 4, label: "Talks &amp; posters" },
-    { value: 2, label: "Species studied (human, mouse)" },
     { value: 3.91, label: "Undergraduate GPA", decimals: 2 },
   ],
 
@@ -63,20 +61,17 @@ window.SITE = {
   research: [
     {
       title: "Brain-State Dynamics Across Modalities & Species",
-      blurb:
-        "Using Hidden Markov Model–based analysis of simultaneous EEG–fMRI in humans and Ca<sup>2+</sup>–fMRI in mice, I identify recurring, nonstationary brain states and map how neural and hemodynamic dynamics couple in time. This work uncovered a reproducible neural–BOLD state motif with strong negative engagement of the default-mode and frontoparietal networks — conserved across modalities and species.",
+      bullets: ["Hidden Markov models of human EEG–fMRI and mouse calcium–fMRI", "Recurring brain states and neural–hemodynamic coupling"],
       tags: ["Simultaneous EEG–fMRI", "Hidden Markov Models", "Brain States"],
     },
     {
       title: "Interpretable Neural Signatures of Neurodegeneration",
-      blurb:
-        "I design frameworks that pair Dynamic Mode Decomposition with deep learning to detect Alzheimer’s disease from EEG while preserving the nonstationary structure of the signal. Clustered pattern projection stabilizes these dynamics into an interpretable, confidence-aware representation for more reliable classification.",
+      bullets: ["Dynamic mode decomposition and deep learning for Alzheimer's detection from EEG", "Clustered pattern projection for reliable disorder patterns"],
       tags: ["EEG", "Dynamic Mode Decomposition", "Machine Learning"],
     },
     {
       title: "Data-Driven Brain Effective Connectivity",
-      blurb:
-        "I work to make brain effective connectivity (BEC) estimation more reliable from two directions: moving beyond Gaussian assumptions with distribution-aware measures of channel capacity, and distilling the causally informative components of nonstationary EEG through data-driven signal filtering. The goal is connectivity that reflects genuine neuronal interactions rather than artifacts of low-frequency synchronization.",
+      bullets: ["Distribution-aware channel capacity for effective connectivity", "Signal filtering to isolate causally informative components"],
       tags: ["Effective Connectivity", "Information Theory", "Signal Filtering"],
     },
   ],
@@ -91,9 +86,9 @@ window.SITE = {
           "Clustered pattern projection for EEG dementia classification: evaluating the reliability of disorder patterns",
         venue: "Frontiers in Neuroscience",
         year: 2026,
-        note: "Accepted · Co-first author",
+        note: "Co-first author",
         selected: true,
-        links: {},
+        links: { Paper: "https://doi.org/10.3389/fnins.2026.1871265" },
       },
       {
         authors: ["Seo J.", "Kang H.", "Kang J.", "Zreikat A. I."],
@@ -115,43 +110,28 @@ window.SITE = {
         year: 2025,
         note: "First author",
         selected: true,
-        abstract:
-          "A CNN framework that applies Dynamic Mode Decomposition to segment eyes-open EEG into short temporal windows and uses a 3D CNN to capture spatio-temporal-spectral structure, outperforming conventional short-epoch spectral pipelines and FFT-based features — with the largest gains in Alzheimer’s classification.",
         links: {
           Paper:
             "https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2025.1706099/full",
         },
       },
     ],
+    inRevision: [
+      { authors: ["Jian J.", "Kang J.", "Hood J.", "Li B.", "Multezem N.", "Mandino F.", "Lake E.", "Xu N."], title: "Channel capacity for time-resolved effective connectivity in functional neuroimaging", venue: "Imaging Neuroscience", year: 2026, note: "In revision", links: { Preprint: "https://doi.org/10.64898/2026.03.28.714906" } },
+    ],
     underReview: [
-      {
-        authors: ["Jian J.", "Multezem N.", "Li B.", "Kang J.", "Xu N."],
-        title:
-          "Beyond Gaussian assumptions: distribution-aware channel capacity for brain effective connectivity",
-        venue: "NeurIPS",
-        year: 2026,
-        note: "Under review",
-        links: {},
-      },
+     { authors: ["Zhao J.", "Kang J.", "Ahluwalia V.", "Allen J.", "Xu N."], title: "From Brain Forecasts to Symptom Prediction: A Case Study in Video-Based Rehabilitation for Post-Concussive Vestibular Dysfunction", venue: "Medical Imaging with Deep Learning (MIDL)", year: 2027, note: "Under review", links: { Preprint: "https://doi.org/10.64898/2026.12.11.26370283" } },
+     { authors: ["Zhao J.", "Kang J.", "Kurniawan C.", "Simberg D.", "Xu N."], title: "When model complexity matters in cross-subject naturalistic fMRI prediction", venue: "International Conference on Learning Representations (ICLR)", year: 2027, note: "Under review", links: { Preprint: "https://doi.org/10.48550/arXiv.2611.04041" } },
+     { authors: ["Jian J.", "Kang J.", "Multezem N.", "Li B.", "Xu N."], title: "Beyond Gaussian assumptions: distribution-aware channel capacity for effective connectivity", venue: "International Conference on Learning Representations (ICLR)", year: 2027, note: "Under review", links: { Preprint: "https://doi.org/10.48550/arXiv.2609.32774" } },
+     { authors: ["Zhao J.", "Simberg D.", "Kang J.", "Kurniawan C.", "Xu N."], title: "Large Distant Gradients Need Not Be Reliable: reliability-weighted credit assignment for long-horizon autoregressive forecasting", venue: "International Conference on Learning Representations (ICLR)", year: 2027, note: "Under review", links: { Preprint: "https://doi.org/10.48550/arXiv.2609.12890" } },
+     { authors: ["Seo J.", "Kang J.*", "Zeki M.", "Kang H."], title: "Grouping Resting-State EEG Spectra in CLN3 Disease using Clustered Pattern Projection", venue: "Journal of Neural Transmission", year: 2027, note: "Under review · Corresponding author", links: {} },
+    ],
+    preprints: [
+      { authors: ["Kang J.", "Seo J."], title: "Detecting high-frequency brain disorder signals using dynamic mode decomposition from EEG", venue: "arXiv", year: 2026, links: { Preprint: "https://doi.org/10.48550/arXiv.2608.02804" } },
     ],
     inPreparation: [
-      {
-        authors: [
-          "Hoheisel L.†",
-          "Kang J.†",
-          "Sathiyamoorthy A.",
-          "Mandino F.",
-          "Bernat E.",
-          "Lake E.",
-          "Xu N.",
-        ],
-        title:
-          "A conserved neural–BOLD brain state reveals glia-associated neurovascular coupling",
-        venue: "In preparation for Nature Neuroscience",
-        year: 2026,
-        note: "Co-first author",
-        links: {},
-      },
+     { authors: ["Hoheisel L.†", "Kang J.†", "Sathiyamoorthy A.", "Mandino F.", "Bernat E.", "Lake E.", "Xu N."], title: "Selective neural-BOLD state correspondence following head motion: links to vigilance and quasi-periodic patterns", venue: "In preparation for Nature Communications", year: 2027, note: "Co-first author", links: {} },
+     { authors: ["Zhao J.", "Kang J.", "Kurniawan C.", "Simberg D.", "Xu N."], title: "When Model Complexity Matters in Naturalistic fMRI: The Roles of Brain History, Stimulus Information, and Hemodynamics", venue: "In preparation for Imaging Neuroscience", year: 2027, links: {} },
     ],
   },
 
@@ -199,6 +179,9 @@ window.SITE = {
 
   // ---- News -----------------------------------------------------------------
   news: [
+    { date: "2026", html: "Awarded a Dean's Fellowship at the University of Maryland." },
+    { date: "2026", html: "Served as a paper reviewer for ACM Transactions on Multimedia Computing, Communications, and Applications." },
+    { date: "2026", html: "Released a preprint on detecting high-frequency brain disorder signals using dynamic mode decomposition from EEG." },
       {
       date: "2026-08-13",
       html:
@@ -231,14 +214,14 @@ window.SITE = {
     {
       school: "University of Maryland, College Park",
       degree: "Ph.D. in Bioengineering",
-      detail: "Fischell Department of Bioengineering · Advised by Prof. Nan Xu",
+      details: "Fischell Department of Bioengineering · Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
       date: "Aug 2026 – Present",
       logo: "assets/umd.svg",
     },
     {
       school: "University of Maryland, College Park",
       degree: "B.S. in Computer Science & Mathematics (Statistics)",
-      detail: "GPA 3.91/4.00 · Cum Laude · Academic mentor: Prof. James A. Yorke",
+      details: "GPA 3.91/4.00 · Cum Laude · Research advisors: Nan Xu and Joshua S. Weitz · Academic advisor: James A. Yorke",
       date: "Jan 2024 – May 2026",
       logo: "assets/umd.svg",
     },
@@ -254,22 +237,25 @@ window.SITE = {
   // ---- Research experience --------------------------------------------------
   experience: [
     {
-      role: "Undergraduate Researcher",
+      role: "Graduate Research Assistant | Undergraduate Researcher",
       org: "INSPIRE Lab, University of Maryland",
-      date: "Nov 2025 – May 2026",
-      mentors: "Prof. Nan Xu · Linnea Hoheisel",
+      date: "Nov 2025 – Present",
+      mentors: "Prof. Nan Xu",
       points: [
         "Discovered a transient cross-frequency neural-state co-expression pattern that reliably co-occurs with a single BOLD state and shows strong negative engagement of the default-mode and frontoparietal networks (validated with a circular-shift permutation test).",
         "Reproduced the pattern across two independent human EEG–fMRI datasets and Ca<sup>2+</sup>–fMRI in mice — evidence for a conserved motif across modalities and species.",
         "Built a Hidden Markov Model brain-state framework spanning neural, cellular, and hemodynamic signals to support biomarker studies in disorders involving frontoparietal dysfunction.",
+        "Co-authored studies on channel-capacity-based effective connectivity, cross-subject fMRI prediction, and reliable gradients for long-horizon forecasting.",
       ],
       links: { Lab: "https://www.inspirelab.site" },
     },
+    { role: "Graduate Rotational Student | Observer", org: "Neurosurgery, University of Maryland Medical Center", date: "Nov 2026 – Dec 2026", mentors: "Dr. Harish Babu", points: ["Initiated a collaboration on a movie-viewing study of intracranial EEG and behavior.", "Observed focused ultrasound, brain tumor resection, and deep brain stimulation procedures."], links: {} },
+    { role: "Graduate Rotational Student", org: "Laboratory of Cognition and Emotion, University of Maryland", date: "Sep 2026 – Nov 2026", mentors: "Dr. Luiz Pessoa", points: ["Initiated a collaboration on decoding emotion during movie viewing.", "Decoded continuous emotion ratings from state sequences and latent trajectories of a switching linear dynamical system."], links: {} },
     {
       role: "REU Student & Undergraduate Researcher",
       org: "Weitz Group, University of Maryland",
       date: "Jun 2025 – Jun 2026",
-      mentors: "Prof. Joshua Weitz · Kejia Zhang",
+      mentors: "Prof. Joshua Weitz",
       points: [
         "Developed an SIRV epidemic model with both deterministic and stochastic simulations to evaluate vaccination strategies across the parameter space of R<sub>0</sub> and vaccination rate.",
         "Identified critical vaccination thresholds and coverage strategies that maximize epidemic control while minimizing resource use; presented at the UMD Summer REU Poster Session.",
@@ -313,9 +299,12 @@ window.SITE = {
       date: "May 2026 – Present",
     },
   ],
+  service: [{ role: "Paper Reviewer", org: "ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)", date: "2026–2027", details: "One review in 2026 and one in 2027" }],
 
   // ---- Awards ---------------------------------------------------------------
   awards: [
+    { name: "Dean's Fellowship ($15,000)", org: "University of Maryland", date: "2026" },
+    { name: "Nebula Research Data Fellowship, Supervisor ($500)", org: "University of Maryland", date: "2026" },
     { name: "CMNS Scholarship Fund ($3,000)", org: "University of Maryland", date: "2025" },
     { name: "President’s Transfer Scholarship ($10,000)", org: "University of Maryland", date: "2024" },
     { name: "President Walker Award", org: "Pennsylvania State University", date: "2023" },
