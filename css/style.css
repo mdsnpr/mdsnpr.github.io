@@ -262,3 +262,5 @@ a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-o
 .nav-links a:hover, .nav-links a.active { color: #a30d20; }
 .nav-links a::after { background: #a30d20; }
 .nav-toggle span { background: #1c1c22; }
+
+.nav-brand, .nav-brand:hover { font-family: var(--serif); font-weight: 600; letter-spacing: .02em; }
