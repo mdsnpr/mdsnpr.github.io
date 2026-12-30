@@ -11,7 +11,7 @@
 ============================================================================= */
 window.SITE = {
   // ---- Identity -------------------------------------------------------------
-  name: "Jacob (Taeyun) Kang",
+  name: "Jacob Kang",
   nameSecondary: "",
   role: "Ph.D. Student in Bioengineering",
   affiliation: "University of Maryland, College Park",
@@ -48,7 +48,7 @@ window.SITE = {
   ],
 
   bio: [
-    "I am a Ph.D. student in Bioengineering at the University of Maryland, advised by <a href='https://www.inspirelab.site/members/nan-xu.html' target='_blank' rel='noopener'>Prof. Nan Xu</a> in the <a href='https://www.inspirelab.site' target='_blank' rel='noopener'>INSPIRE Lab</a>. I earned my B.S. in Computer Science and Mathematics (Statistics) at Maryland.",
+    "I am a Ph.D. student in Bioengineering at the University of Maryland, advised by <a href='https://www.inspirelab.site/members/nan-xu.html' target='_blank' rel='noopener'>Prof. Nan Xu</a> in the <a href='https://www.inspirelab.site' target='_blank' rel='noopener'>INSPIRE Lab</a>. I earned my B.S. in Computer Science and Mathematics (Statistics) at Maryland. My academic advisor is <a href='https://ipst.umd.edu/people/james-a-yorke' target='_blank' rel='noopener'>James A. Yorke</a>, and I have collaborated with <a href='https://psyc.umd.edu/facultyprofile/pessoa/luiz' target='_blank' rel='noopener'>Luiz Pessoa</a> and <a href='https://medschool.umaryland.edu/profiles/babu-harish/' target='_blank' rel='noopener'>Harish Babu</a>.",
      "My research focuses on neural world modeling of brain-emotion and brain-state dynamics across modalities and species. I use generative and hidden Markov models to study recurring brain states and neural-hemodynamic coupling in human EEG-fMRI and mouse calcium-fMRI.",
   ],
 
@@ -222,15 +222,15 @@ window.SITE = {
     {
       school: "University of Maryland, College Park",
       degree: "Ph.D. in Bioengineering",
-      details: "Fischell Department of Bioengineering · Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
-      detail: "Research advisor: Nan Xu · Academic advisor: James A. Yorke · Collaborators: Luiz Pessoa and Harish Babu",
+      details: "Fischell Department of Bioengineering",
+      detail: "",
       date: "Aug 2026 – Present",
       logo: "assets/umd.svg",
     },
     {
       school: "University of Maryland, College Park",
       degree: "B.S. in Computer Science & Mathematics (Statistics)",
-      details: "GPA 3.91/4.00 · Cum Laude · Research advisors: Nan Xu and Joshua S. Weitz · Academic advisor: James A. Yorke",
+      details: "GPA 3.91/4.00 · Cum Laude",
        detail: "GPA 3.91/4.00",
       date: "Jan 2024 – May 2026",
       logo: "assets/umd.svg",
