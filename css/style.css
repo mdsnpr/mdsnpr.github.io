@@ -10,9 +10,9 @@
   --faint:     #8a8d99;
   --line:      #e8e5dd;
   --line-2:    #f0ede6;
-  --accent:    #3d3f8f;
-  --accent-ink:#2f3170;
-  --accent-soft:#eeeef7;
+   --accent: #e21833;
+  --accent-ink: #a30d20;
+  --accent-soft: #fce8eb;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --wrap: 1080px;
@@ -254,3 +254,9 @@ a:hover { color: var(--accent-ink); text-decoration: underline; text-underline-o
 .research-figure img { display: block; width: 100%; height: auto; }
 .research-figure figcaption { margin-top: 8px; font-size: .8rem; line-height: 1.4; }
 @media (max-width: 760px) { #research-list { grid-template-columns: 1fr; } #research-list .research-item:has(.research-figure) { grid-template-columns: 1fr; } }
+/* Maryland-inspired red and gold navigation */
+.nav, .nav-links { background: #a30d20; }
+.nav, .nav.scrolled { border-bottom: 3px solid #ffd200; }
+.nav-brand, .nav-brand:hover, .nav-links a, .nav-links a:hover, .nav-links a.active { color: #fff; }
+.nav-links a::after { background: #ffd200; }
+.nav-toggle span { background: #fff; }
