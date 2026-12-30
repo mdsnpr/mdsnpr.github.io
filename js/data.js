@@ -38,10 +38,13 @@ window.SITE = {
 
   interests: [
     "Computational Neuroscience",
-    "Brain Imaging",
-    "Machine Learning",
+    "Generative AI",
+    "World Model",
+    "Brain-Emotion Dynamics",
+    "Affective Computing",
+    "Neuroimaging",
+    "Electrophysiology",
     "Nonstationary Dynamics",
-    "Emotion",
   ],
 
   bio: [
@@ -321,15 +324,6 @@ window.SITE = {
   // ---- Skills ---------------------------------------------------------------
   skills: [
     { group: "Programming", items: ["MATLAB", "Python", "R", "SAS"] },
-    {
-      group: "Computational Methods",
-      items: [
-        "Hidden Markov Models",
-        "Dynamic Mode Decomposition",
-        "Machine Learning",
-        "Time-Series Analysis",
-        "Mathematical & Statistical Modeling",
-      ],
-    },
+    { group: "Neuroscience Tools", items: ["FreeSurfer", "BrainNetViewer", "fMRIPrep", "Nibabel", "MNE", "NeuroMaps", "TheVirtualBrain"] },
   ],
 };
